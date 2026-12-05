@@ -5,7 +5,7 @@
 
 import string
 
-# Abecedario español (incluye la Ñ)
+# Abecedario español (incluye la Ñ) uppa
 abecedario = "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ"
 
 def mostrar_abecedario():
